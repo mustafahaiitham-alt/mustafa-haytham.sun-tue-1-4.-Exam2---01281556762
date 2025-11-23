@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact US</title>
+    <link rel="stylesheet" href="../CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/media.css">
+    <script src="https://kit.fontawesome.com/edaf7070c4.js" crossorigin="anonymous"></script>
+</head>
+
+<body class="m-0 bg-black">
+    <header>
+        <div id="SIDNAV" class="sidnav py-4 px-2">
+            <div class="d-flex flex-column justify-content-between h-100">
+                <div class="navLinks">
+                    <ul class="links list-unstyled">
+                        <li class="p-2 fs-5"><a href="search.html" class="text-decoration-none text-white text-center">Search</a>
+                        </li>
+                        <li class="p-2 fs-5"><a href="categories.html"
+                                class="text-decoration-none text-white text-center">Categories</a></li>
+                        <li class="p-2 fs-5"><a href="area.html" class="text-decoration-none text-white text-center">Area</a>
+                        </li>
+                        <li class="p-2 fs-5"><a href="ingredients.html"
+                                class="text-decoration-none text-white text-center">Ingredients</a></li>
+                        <li class="p-2 fs-5"><a href="contact.html"
+                                class="text-decoration-none text-white text-center">ContactUs</a></li>
+                    </ul>
+                </div>
+                <div class="social">
+                    <ul class="socialLinks list-unstyled d-flex gap-2">
+                        <li class="fs-5 text-white"><i class="fa-brands fa-facebook-f"></i></li>
+                        <li class="fs-5 text-white"><i class="fa-brands fa-instagram"></i></li>
+                        <li class="fs-5 text-white"><i class="fa-brands fa-twitter"></i></li>
+                    </ul>
+                    <div>
+                        <p class="copyright text-white">Copyright Â© 2019 All Right Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="TOPNAV" class="topnav d-flex flex-column justify-content-between py-4 px-2 align-items-center">
+            <figure>
+                <img class="w-100 rounded-circle" src="../CSS/gettyimages-1414385989-612x612.jpg" alt="nav logo">
+            </figure>
+            <div id="navToggle" class="navToggle">
+                <i id="toggle" class="fa-solid fa-toggle-off fs-3"></i>
+            </div>
+            <div class="topnavicon">
+                <ul class="list-unstyled">
+                    <li><a class="text-decoration-none text-black" href="#"><i class="fa-solid fa-globe"></i></a></li>
+                    <li><a class="text-decoration-none text-black" href="#"><i class="fa-solid fa-circle-nodes"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <div class="container vh-100 d-flex align-items-center justify-content-center">
+        <div class="row w-75 g-4">
+            <div class="col-lg-6">
+                <ul class="list-unstyled d-flex flex-column gap-4">
+                    <li><input id="nameInput" class="form-control" type="text" placeholder="Enter your name"></li>
+                    <li><input id="phoneInput" class="form-control" type="tel" placeholder="Enter your phone number"></li>
+                    <li><input id="passInput" class="form-control" type="password" placeholder="Enter your password"></li>
+                </ul>
+            </div>
+            <div class="col-lg-6">
+                <ul class="list-unstyled d-flex flex-column gap-4">
+                    <li><input id="emailInput" class="form-control" type="email" placeholder="Enter your email"></li>
+                    <li><input id="ageInput" class="form-control" type="number" placeholder="Enter your age"></li>
+                    <li><input id="rePassInput" class="form-control" type="password" placeholder="Re enter your password"></li>
+                </ul>
+            </div>
+            <div class="col-12 d-flex justify-content-center align-items-center">
+                <button id="submitBtn" class="contactbtn" type="button">Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../JavaScript/bootstrap.min.js"></script>
+    <script type="module" src="../JavaScript/main.js" defer></script>
+    <script src="../JavaScript/contact.js"></script>
+</body>
+
+</html>

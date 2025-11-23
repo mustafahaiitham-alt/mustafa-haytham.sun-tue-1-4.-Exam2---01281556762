@@ -1,0 +1,225 @@
+.sidnav {
+    background-color: black;
+    position: fixed;
+    left: -200px;
+    top: 0;
+    height: 100vh;
+    width: 12.5rem;
+    transition: all 0.8s ease;
+    opacity: 0;
+    z-index: 3;
+}
+
+.topnav {
+    background-color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 5.25rem;
+    transition: all 0.8s ease;
+    z-index: 3;
+}
+
+.openside {
+    left: 0;
+    opacity: 1;
+}
+
+.opentop {
+    left: 12.5rem;
+}
+
+.links li {
+    transform: translateY(200px);
+    transition: all 0.4s ease-in;
+    opacity: 0;
+}
+
+.openside .links li {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.links li:nth-child(1) {
+    transition-delay: 0.2s;
+}
+
+.links li:nth-child(2) {
+    transition-delay: 0.3s;
+}
+
+.links li:nth-child(3) {
+    transition-delay: 0.4s;
+}
+
+.links li:nth-child(4) {
+    transition-delay: 0.5s;
+}
+
+.links li:nth-child(5) {
+    transition-delay: 0.6s;
+}
+
+.mealcard {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    transition: all .18s ease;
+}
+
+.mealcard img {
+    width: 100%;
+    object-fit: cover;
+    transition: all .5s ease;
+}
+
+.overlayer {
+    width: 100%;
+    height: 100%;
+    top: 100%;
+    left: 0;
+    position: absolute;
+    z-index: 2;
+    background-color: rgba(255, 255, 255, 0.7);
+    transition: all 0.45s ease;
+    display: flex;
+    align-items: center;
+}
+
+.mealcard:hover .overlayer {
+    top: 0;
+}
+
+.mealcard:hover img {
+    transform: scale(1.25);
+}
+
+
+.categorycard {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    transition: all .18s ease;
+}
+
+.categorycard img {
+    width: 100%;
+    object-fit: cover;
+    transition: all .5s ease;
+}
+
+.overlayer {
+    width: 100%;
+    height: 100%;
+    top: 100%;
+    left: 0;
+    position: absolute;
+    z-index: 2;
+    background-color: rgba(255, 255, 255, 0.7);
+    transition: all 0.45s ease;
+    display: flex;
+    align-items: center;
+}
+
+.categorycard:hover .overlayer {
+    top: 0;
+}
+
+.categorycard:hover img {
+    transform: scale(1.25);
+}
+
+.contactbtn {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    border: 1px solid crimson;
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+    margin-top: 10px;
+    width: 40%;
+    font-size: 18px;
+    transition: all 0.4s ease;
+}
+
+.contactbtn:hover {
+    background-color: crimson;
+}
+
+.input::placeholder {
+    color: white;
+    opacity: 1;
+}
+
+input.invalid {
+    border: 2px solid red !important;
+}
+
+input.valid {
+    border: 2px solid green !important;
+}
+
+.boxlightimg {
+    width: 100%;
+    height: 30rem;
+    border-radius: .3rem;
+    object-fit: cover;
+
+}
+.tagbtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 8px;
+    text-align: center;
+    margin-top: 10px;
+    width: 50%;
+    font-size: 18px;
+}
+.slight {
+    transition: all 0.2s ease;
+}
+.slight:hover {
+    background-color:rgb(3, 112, 3) !important ;
+}
+.ylight {
+    transition: all 0.2s ease;
+}
+.ylight:hover {
+    background-color:rgb(171, 16, 16) !important ;
+}
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    backdrop-filter: blur(5px);
+    display: none;
+    z-index: 99999;
+    overflow-y: auto;
+}
+.lightbox.active {
+    display: block;
+}
+#recipesContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.recipe-badge {
+    background-color: rgba(255, 255, 255, 0.2);
+    border: none;
+    border-radius: 5px;
+    padding: 5px 8px;
+    color: white;
+    font-size: 0.85rem;
+    cursor: default;
+}
+

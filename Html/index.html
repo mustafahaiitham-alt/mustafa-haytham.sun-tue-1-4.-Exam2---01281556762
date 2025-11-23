@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home</title>
+  <script src="https://kit.fontawesome.com/edaf7070c4.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../CSS/bootstrap.min.css" />
+  <link rel="stylesheet" href="../CSS/style.css" />
+  <link rel="stylesheet" href="../CSS/media.css" />
+</head>
+
+<body class="m-0 bg-black">
+  <header>
+    <div id="SIDNAV" class="sidnav py-4 px-2">
+      <div class="d-flex flex-column justify-content-between h-100">
+        <div class="navLinks">
+          <ul class="links list-unstyled">
+            <li class="p-2 fs-5">
+              <a href="search.html" class="text-decoration-none text-white text-center">Search</a>
+            </li>
+            <li class="p-2 fs-5">
+              <a href="categories.html" class="text-decoration-none text-white text-center">Categories</a>
+            </li>
+            <li class="p-2 fs-5">
+              <a href="area.html" class="text-decoration-none text-white text-center">Area</a>
+            </li>
+            <li class="p-2 fs-5">
+              <a href="ingredients.html" class="text-decoration-none text-white text-center">Ingredients</a>
+            </li>
+            <li class="p-2 fs-5">
+              <a href="contact.html" class="text-decoration-none text-white text-center">ContactUs</a>
+            </li>
+          </ul>
+        </div>
+        <div class="social">
+          <ul class="socialLinks list-unstyled d-flex gap-2">
+            <li class="fs-5 text-white">
+              <i class="fa-brands fa-facebook-f"></i>
+            </li>
+            <li class="fs-5 text-white">
+              <i class="fa-brands fa-instagram"></i>
+            </li>
+            <li class="fs-5 text-white">
+              <i class="fa-brands fa-twitter"></i>
+            </li>
+          </ul>
+          <div>
+            <p class="copyright text-white">
+              Copyright © 2019 All Right Reserved.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="TOPNAV" class="topnav d-flex flex-column justify-content-between py-4 px-2 align-items-center">
+      <figure>
+        <img class="w-100 rounded-circle" src="../CSS/gettyimages-1414385989-612x612.jpg" alt="nav logo" />
+      </figure>
+      <div id="navToggle" class="navToggle">
+        <i id="toggle" class="fa-solid fa-toggle-off fs-3"></i>
+      </div>
+      <div class="topnavicon">
+        <ul class="list-unstyled">
+          <li>
+            <a class="text-decoration-none text-black" href="#"><i class="fa-solid fa-globe"></i></a>
+          </li>
+          <li>
+            <a class="text-decoration-none text-black" href="#"><i class="fa-solid fa-circle-nodes"></i></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <div class="container py-5 mx-auto">
+    <div class="row g-3" id="displayrow"></div>
+  </div>
+
+  <div id="lightbox" class="lightbox">
+    <div class="container py-5">
+      <div class="row">
+        <div class="col-lg-5">
+          <img class="boxlightimg" src="../CSS/gettyimages-1414385989-612x612.jpg" alt="pic" />
+          <h2 class="text-white">Lorem, ipsum.</h2>
+        </div>
+        <div class="col-lg-7">
+          <h3 class="text-white fw-bold p-2">Instructions</h3>
+          <p class="text-white p-2 fs-5 lh-base"></p>
+
+          <h3 id="mealArea" class="text-white fw-bold p-2">Area :</h3>
+          <h3 id="mealCategory" class="text-white fw-bold p-2">Category :</h3>
+
+          <h3 class="text-white px-2">Recipes -></h3>
+          <div id="recipesContainer" class="mt-2"></div>
+
+          <div class="mt-3">
+            <h3 class="text-white fw-bold">Tags</h3>
+            <div id="tagsContainer" class="d-flex gap-2 flex-wrap"></div>
+          </div>
+
+          <div class="d-flex gap-3 justify-content-center align-items-center w-50 mt-3">
+            <a id="sourceBtn" target="_blank" class="tagbtn bg-success slight text-decoration-none">Source</a>
+            <a id="youtubeBtn" target="_blank" class="tagbtn bg-danger ylight text-decoration-none">Youtube</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../JavaScript/bootstrap.min.js"></script>
+  <script type="module" src="../JavaScript/main.js" defer></script>
+</body>
+
+</html>
